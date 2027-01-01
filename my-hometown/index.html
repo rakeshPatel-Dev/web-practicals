@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- Name: Rakesh Patel | Section: B -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Hometown: Kathmandu</title>
+</head>
+<body>
+
+  <!-- Task 1: Text -->
+  <h1>Kathmandu</h1>
+  <h2>About my town</h2>
+
+  <!-- WHY: I used strong on "capital of Nepal" because it is the most important thing to know about my town. b would only make it look bold without saying it is important. -->
+  <!-- WHAT: The title on abbr shows the full form "Metres" when I hover over "m". -->
+  <!-- GUESS: If I type 5 spaces between "quiet" and "mornings", all 5 will show. RESULT: Only 1 space showed, because the browser joins extra spaces into one. -->
+  <p>Kathmandu is the <strong>capital of Nepal</strong>, at about 1,400 <abbr title="Metres">m</abbr> above sea level. I <em>really</em> like its quiet     mornings, when the temple bells are easy to hear.</p>
+
+  <address>
+    Tinkune, 29<br>
+    Kathmandu<br>
+    Bagmati Province, Nepal
+  </address>
+  <hr>
+
+  <!-- Task 2: Lists -->
+  <h2>Food and travel</h2>
+
+  <!-- WHY: The foods are in a ul because their order does not matter. The travel steps are in an ol because I must do them in that order. -->
+  <!-- WHAT: The nested ul is inside the li for Newari khaja set, before that li closes, so it lists the parts of that meal only. -->
+  <ul>
+    <li>Newari khaja set
+      <ul>
+        <li>Chiura</li>
+        <li>Chhoila</li>
+        <li>Aloo achar</li>
+      </ul>
+    </li>
+    <li>Yomari</li>
+    <li>Momo</li>
+  </ul>
+
+  <ol>
+    <li>Walk from my home to the nearest bus stop in Tinkune.</li>
+    <li>Take a bus towards Koteshwor.</li>
+    <li>Get off near IMS and walk to the gate.</li>
+  </ol>
+
+  <dl>
+    <dt>Tole</dt>
+    <dd>A neighbourhood.</dd>
+    <dt>Chowk</dt>
+    <dd>A square or place where roads meet.</dd>
+  </dl>
+
+  <!-- Task 3: Links and image -->
+  <h2>See more</h2>
+  <ul>
+    <li><a href="https://en.wikipedia.org/wiki/Kathmandu" target="_blank">Read about Kathmandu</a></li>
+    <li><a href="pages/contact.html">Contact me</a></li>
+    <li><a href="#plan">My two-day plan</a></li>
+  </ul>
+
+  <!-- WHY: My alt text says what the picture is about, so someone who cannot see it still learns that it shows my town. -->
+  <!-- GUESS: If I spell the file name wrong, the page will show an empty space. -->
+  <!-- RESULT: It showed a broken image icon with my alt text. -->
+  <figure>
+    <img src="image/image.png" alt="My hometown, Kathmandu" width="400" height="250">
+    <figcaption>My hometown, Kathmandu</figcaption>
+  </figure>
+
+  <!-- Task 4: Table -->
+  <h2 id="plan">My two-day visit plan</h2>
+
+  <!-- WHY: The Afternoon row has one cell fewer because the Day 1 Swayambhunath cell has rowspan 2 and already fills that place. -->
+  <!-- WHAT: thead holds the Time, Day 1 and Day 2 headings. tbody holds the morning, afternoon and evening activities. tfoot holds the cost of each day. -->
+  <table>
+    <caption>Two days in Kathmandu</caption>
+    <thead>
+      <tr>
+        <th>Time</th>
+        <th>Day 1</th>
+        <th>Day 2</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>Morning</th>
+        <td rowspan="2">Visit Swayambhunath</td>
+        <td>Visit Pashupatinath</td>
+      </tr>
+      <tr>
+        <th>Afternoon</th>
+        <td>Walk around Boudhanath</td>
+      </tr>
+      <tr>
+        <th>Evening</th>
+        <td colspan="2">Walk and dinner in Thamel</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <th>Cost</th>
+        <td>Rs 1000</td>
+        <td>Rs 1200</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <!-- REVIEWED BY: Sagar Joshi. Clearest comment: the WHY on the nested ul. Needs a better reason: the GUESS and RESULT on the image file name. -->
+</body>
+</html>

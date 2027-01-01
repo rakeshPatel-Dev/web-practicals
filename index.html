@@ -6,6 +6,82 @@
     <title>Web Practicals</title>
 </head>
 <body>
-    
+
+    <h2>Text Semantics Examples</h2>
+
+    <ul>
+        <li>
+            <strong>abbr:</strong>
+            <p>The <abbr title="HyperText Markup Language">HTML</abbr> specification is maintained by the <abbr title="World Wide Web Consortium">W3C</abbr>.</p>
+        </li>
+        <li>
+            <strong>blockquote:</strong>
+            <blockquote cite="https://www.w3.org/standards/webdesign/">
+                <p>The power of the Web is in its universality. Access by everyone regardless of disability is an essential aspect.</p>
+                <footer>— <cite>Tim Berners-Lee, W3C Director</cite></footer>
+            </blockquote>
+        </li>
+        <li>
+            <strong>q / cite:</strong>
+            <p>As <cite>Shakespeare</cite> wrote, <q cite="https://www.folger.edu/explore/shakespeares-works/hamlet/">To be, or not to be, that is the question.</q></p>
+        </li>
+        <li>
+            <strong>code:</strong>
+            <p>Use the <code>console.log()</code> function to print output to the console.</p>
+        </li>
+        <li>
+            <strong>kbd:</strong>
+            <p>Press <kbd>Ctrl</kbd> + <kbd>C</kbd> to copy the selected text.</p>
+        </li>
+        <li>
+            <strong>var:</strong>
+            <p>In the equation <var>E</var> = <var>m</var><var>c</var><sup>2</sup>, <var>E</var> is energy and <var>m</var> is mass.</p>
+        </li>
+        <li>
+            <strong>samp:</strong>
+            <p>Program output: <samp>Hello, World!</samp></p>
+        </li>
+        <li>
+            <strong>address:</strong>
+            <address>
+                Written by <a href="mailto:student@example.com">Student Name</a>.<br>
+                Visit us at: Example College, Ahmedabad, Gujarat, India.
+            </address>
+        </li>
+    </ul>
+
+    <dl>
+        <dt>Definition List Example:</dt>
+        <dd> This is a simple definition list.</dd>
+
+        <dt>HTML:</dt>
+        <dd>HyperText Markup Language, the standard markup language for creating web pages.</dd>
+
+        <dt>CSS:</dt>
+        <dd>Cascading Style Sheets, a style sheet language used for describing the presentation of a document written in HTML or XML.</dd>
+
+        <dt>JavaScript:</dt>
+        <dd>A programming language commonly used in web development to create interactive effects within web browsers.</dd>
+
+        <dt>DOM:</dt>
+        <dd>Document Object Model, a programming interface for web documents that represents the page so that programs can change the document structure, style, and content.</dd>
+    </dl>
+
+    <a href="https://rakeshpatel.me" rel="noopener noreferrer" target="_blank">Visit My Portfolio</a>
+
+    <!-- the rel="noopener noreferrer" attribute is used to prevent the new page from being able to access the original page's window object
+     It is a security measure to prevent the new page from accessing the original page's resources.
+     It means that the new page cannot access the original page's window object, and the original page cannot access the new page's window object. instead, they are isolated from each other. 
+     
+     in layman 's terms, it means that when you click on the link, the new page will open in a new tab or window, and it won't be able to access any information from the original page. This is a good practice for security and privacy reasons.
+     example: if the new page is malicious, it won't be able to steal any information from the original page. because the new page is isolated from the original page, it can't access any cookies, local storage, or other sensitive information that might be stored on the original page. This helps to protect your privacy and security while browsing the web. but if you don't use the rel="noopener noreferrer" attribute, the new page could potentially access the original page's window object and steal sensitive information. This is why it's important to use this attribute when linking to external websites.
+
+     the part noopener means that the new page will not have access to the window.opener property, which is a reference to the original page's window object. This prevents the new page from being able to manipulate the original page or access any of its resources.
+
+     the part noreferrer means that the new page will not be able to access the referrer information, which is the URL of the original page. This prevents the new page from being able to track where the user came from or gather any information about their browsing habits.
+     -->
+
+
+
 </body>
 </html>
